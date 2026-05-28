@@ -1,0 +1,14 @@
+Crie:
+
+Uma tela Home 
+
+Uma tela Perfil 
+
+Uma tela Configurações 
+
+Depois:
+
+registre todas no Stack Navigator 
+
+importe as rotas no App.tsx
+
